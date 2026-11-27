@@ -1,0 +1,26 @@
+PROJECT PRESENTATION NOTES
+
+Project: Restaurant Management System
+Technologies: Python, MySQL, SQL
+
+Short introduction:
+"My project is a Restaurant Management System developed using Python and MySQL. It helps manage menu items, customer orders, and billing. Python is used for the application logic, while MySQL stores menu and order information. The system calculates the total bill automatically and maintains order history, reducing manual work."
+
+Main modules:
+1. Menu management – view and add food items.
+2. Order management – select items and quantities for a customer.
+3. Billing – calculate and display an itemized bill.
+4. Order history – view previously saved orders.
+
+Why MySQL?
+"MySQL is a relational database. It stores menu items and order records in structured tables and connects order details using primary and foreign keys."
+
+Important concepts to explain:
+- Primary key: uniquely identifies a record.
+- Foreign key: links order details to the related order and menu item.
+- Parameterized query: passes values separately from SQL text, helping prevent SQL injection.
+- Transaction: saves the order and its order lines together; if an error occurs, changes are rolled back.
+- Decimal: used for money calculations to avoid common floating-point rounding issues.
+
+Be honest:
+This is a console-based educational prototype. Explain only the features you have tested and understand.
